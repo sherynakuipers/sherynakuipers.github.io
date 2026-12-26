@@ -1,0 +1,18 @@
+[
+  {
+    "path": "/about",
+    "label": "About"
+  },
+  {
+    "path": "/resume",
+    "label": "Resume"
+  },
+  {
+    "path": "/github",
+    "label": "GitHub"
+  },
+  {
+    "path": "/contact",
+    "label": "Contact"
+  }
+]

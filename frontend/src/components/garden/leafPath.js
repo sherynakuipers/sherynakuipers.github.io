@@ -1,0 +1,1 @@
+export const LEAF_PATH = 'M0 0C12 -18 34 -16 46 0C34 13 12 13 0 0Z'

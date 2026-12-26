@@ -28,17 +28,39 @@ export const theme = createTheme({
         background: { default: '#1a2014', paper: '#252d1b' },
         text: { primary: '#faf9f4', secondary: '#c9cfb4' },
         divider: '#3d4730',
-        garden: { ...garden, olive: '#38411f', shade: '#2a3118', web: '#6f7a5a' },
+        garden: {
+          ...garden,
+          ink: '#0f130b',
+          olive: '#414b25',
+          shade: '#323a1b',
+          web: '#6f7a5a',
+        },
       },
     },
   },
   shape: { borderRadius: 16 },
   typography: {
     fontFamily: '"DM Sans", sans-serif',
-    h1: { ...heading, fontSize: 'clamp(2.75rem, 6vw, 4.5rem)', lineHeight: 1 },
-    h2: { ...heading, fontSize: 'clamp(2rem, 4vw, 2.75rem)' },
+    h1: {
+      ...heading,
+      fontSize: 'clamp(3.25rem, 7.5vw, 7rem)',
+      lineHeight: 0.95,
+      letterSpacing: '-0.03em',
+    },
+    h2: {
+      ...heading,
+      fontSize: 'clamp(2.25rem, 4.5vw, 4rem)',
+      lineHeight: 1,
+      letterSpacing: '-0.02em',
+    },
     h3: { ...heading, fontSize: '1.4rem' },
     overline: { fontSize: '1rem', letterSpacing: '0.3em', lineHeight: 1.6 },
-    button: { textTransform: 'none', fontWeight: 700 },
+    button: { textTransform: 'none', fontWeight: 700, fontSize: '1rem' },
+  },
+  components: {
+    MuiButton: {
+      defaultProps: { disableElevation: true },
+      styleOverrides: { root: { borderRadius: 999, padding: '10px 24px' } },
+    },
   },
 })

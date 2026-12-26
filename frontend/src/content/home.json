@@ -1,0 +1,23 @@
+{
+  "tagline": "I enjoy looking beyond the technical side of a project to create practical, effective solutions.",
+  "about": {
+    "title": "More than code",
+    "text": "I thrive on teamwork and new challenges. I co-founded the study association 'Women in Tech' for the Rotterdam Academy, coached a girls' basketball team and love working with people from other disciplines.",
+    "link": "Get to know me"
+  },
+  "resume": {
+    "title": "Where I've grown",
+    "link": "See my full resume"
+  },
+  "github": {
+    "title": "What I'm building",
+    "text": "My public projects and code live on GitHub.",
+    "link": "Browse my GitHub"
+  },
+  "contact": {
+    "badge": "Coming soon",
+    "title": "Got a small project in mind?",
+    "text": "Soon you can reach out to me here for small software projects.",
+    "link": "Take a look"
+  }
+}

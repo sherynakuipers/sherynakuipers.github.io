@@ -1,0 +1,28 @@
+{
+  "work": [
+    {
+      "title": "Junior Software Engineer",
+      "place": "Onesurance",
+      "period": "November 2025 - current",
+      "text": "Focused on RESTful API development, client-server communication, and implementing intuitive UI/UX."
+    },
+    {
+      "title": "Junior Support Engineer",
+      "place": "Sirrus",
+      "period": "August 2025 - October 2025",
+      "text": "Provided first-line support in Microsoft environments via email and phone. Obtained the MS-900 and AZ-900 certifications."
+    },
+    {
+      "title": "Software Developer Intern",
+      "place": "Police Netherlands",
+      "period": "March 2025 - June 2025",
+      "text": "Developed the frontend of a Google Forms-like application, including user management and a data analytics interface."
+    },
+    {
+      "title": "IT/Marketing employee",
+      "place": "Breur Groothandel",
+      "period": "June 2024 - December 2024",
+      "text": "Focused on populating web pages with content and setting up email campaigns."
+    }
+  ]
+}
