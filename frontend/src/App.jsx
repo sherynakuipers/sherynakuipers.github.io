@@ -1,35 +1,25 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+import CssBaseline from '@mui/material/CssBaseline'
+import { styled, ThemeProvider } from '@mui/material/styles'
+import Typography from '@mui/material/Typography'
+import { theme } from './theme'
 
-function App() {
-  const [count, setCount] = useState(0)
+const Hero = styled('main')({
+  minHeight: '100vh',
+  display: 'grid',
+  placeContent: 'center',
+  textAlign: 'center',
+})
 
+export default function App() {
   return (
-    <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.jsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
-    </>
+    <ThemeProvider theme={theme}>
+      <CssBaseline />
+      <Hero>
+        <Typography variant="h1">Sheryna Kuipers</Typography>
+        <Typography variant="overline" color="textSecondary">
+          Software Engineer
+        </Typography>
+      </Hero>
+    </ThemeProvider>
   )
 }
-
-export default App
