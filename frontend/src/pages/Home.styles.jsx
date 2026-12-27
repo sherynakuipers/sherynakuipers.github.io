@@ -1,4 +1,3 @@
-import Chip from '@mui/material/Chip'
 import { styled } from '@mui/material/styles'
 
 export const Root = styled('div')(({ theme }) => ({
@@ -10,10 +9,4 @@ export const Root = styled('div')(({ theme }) => ({
 export const Story = styled('div')(({ theme }) => ({
   padding: theme.spacing(0, 5, 10, 8),
   [theme.breakpoints.down('md')]: { padding: theme.spacing(0, 3, 4) },
-}))
-
-export const SoonChip = styled(Chip)(({ theme }) => ({
-  color: theme.vars.palette.garden.ink,
-  backgroundColor: theme.vars.palette.garden.pot,
-  fontWeight: 700,
 }))

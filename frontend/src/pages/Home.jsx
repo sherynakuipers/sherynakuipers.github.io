@@ -3,10 +3,11 @@ import ChapterPanel from '../components/ChapterPanel'
 import Garden from '../components/garden/Garden'
 import Hero from '../components/Hero'
 import RoleList from '../components/RoleList'
+import SoonChip from '../components/SoonChip'
 import home from '../content/home.json'
 import resume from '../content/resume.json'
 import site from '../content/site.json'
-import { Root, SoonChip, Story } from './Home.styles'
+import { Root, Story } from './Home.styles'
 
 export default function Home() {
   return (

@@ -10,6 +10,7 @@ export const Stem = styled(motion.path)(({ theme }) => ({
 export const LeafShape = styled('path')(({ theme }) => ({
   fill: theme.vars.palette.garden.leaf,
   transition: 'fill 200ms',
+  '&[data-wilted="true"]': { fill: theme.vars.palette.garden.wilted },
   '&[data-active="true"]': { fill: theme.vars.palette.garden.pot },
 }))
 

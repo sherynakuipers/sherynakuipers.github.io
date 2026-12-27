@@ -4,6 +4,7 @@ const heading = { fontFamily: '"League Spartan", sans-serif', fontWeight: 700 }
 
 const garden = {
   leaf: '#a6bc6a',
+  wilted: '#b8a468',
   pot: '#dcba3f',
   ink: '#2e2e2e',
   skin: '#e79a80',

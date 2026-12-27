@@ -1,0 +1,13 @@
+{
+  "badge": "Coming soon",
+  "title": "Got a small project in mind?",
+  "text": "Soon you can use this form to ask me about small software projects.",
+  "alternative": "Until then, you can find me on LinkedIn.",
+  "linkedIn": "Go to LinkedIn",
+  "submit": "Send message",
+  "fields": [
+    { "name": "name", "label": "Your name" },
+    { "name": "email", "label": "Your email", "type": "email" },
+    { "name": "message", "label": "What would you like me to build?", "multiline": true, "rows": 5 }
+  ]
+}

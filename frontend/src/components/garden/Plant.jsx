@@ -4,8 +4,9 @@ import { Branch, LeafGroup, LeafShape, Pot, PotRim, Stem } from './Plant.styles'
 
 const STEM_BOTTOM = 240
 const LEAF_SPACING = 25
+const DROOP_ANGLE = 95
 
-function Leaf({ growth, index, count, active, onHover }) {
+function Leaf({ growth, index, count, active, wilted, onHover }) {
   const isTip = index === count - 1
   const side = index % 2 ? -1 : 1
   const angle = isTip ? -90 : -35
@@ -19,9 +20,18 @@ function Leaf({ growth, index, count, active, onHover }) {
       onPointerEnter={() => onHover?.(index)}
       onPointerLeave={() => onHover?.(null)}
     >
-      <LeafGroup style={{ scale, originX: 0, originY: 0.5 }}>
+      <LeafGroup
+        style={{ scale, originX: 0, originY: 0.5 }}
+        initial={false}
+        animate={{ rotate: wilted ? DROOP_ANGLE : 0 }}
+      >
         <Branch d="M0 0H18" />
-        <LeafShape d={LEAF_PATH} transform="translate(12 0)" data-active={active} />
+        <LeafShape
+          d={LEAF_PATH}
+          transform="translate(12 0)"
+          data-active={active}
+          data-wilted={wilted}
+        />
       </LeafGroup>
     </g>
   )
@@ -38,6 +48,7 @@ export default function Plant({
   leafCount = 8,
   activeLeaf,
   onLeafHover,
+  wilted = false,
   ...props
 }) {
   const stemLength = useTransform(growth, [0, 0.85], [0, 1])
@@ -52,6 +63,7 @@ export default function Plant({
           index={index}
           count={leafCount}
           active={index === activeLeaf}
+          wilted={wilted}
           onHover={onLeafHover}
         />
       ))}
