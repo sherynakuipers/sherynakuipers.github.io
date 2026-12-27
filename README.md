@@ -14,28 +14,11 @@ The site has a light and a dark mode, works on phones and respects the reduced m
 
 ## Built with
 
-- **Frontend**: React, Vite, Material UI, Motion and React Router
-- **Backend**: Python and FastAPI
+React, Vite, Material UI, Motion and React Router. The site runs on GitHub Pages.
 
 ## Getting started
 
-The easiest way is to open the repo in VS Code and choose **Reopen in Container**. This needs Docker and the Dev Containers extension. The container comes with Python, Node and the backend packages.
-
-Without the container, you need Python 3.11 and Node 20, and you install the backend packages yourself:
-
-```bash
-cd backend
-pip install -r requirements.txt
-```
-
-Start the backend:
-
-```bash
-cd backend
-uvicorn app.main:app --reload
-```
-
-Start the frontend in a second terminal:
+You need Node 24. Or open the repo in VS Code and choose **Reopen in Container**, which sets everything up for you. That needs Docker and the Dev Containers extension.
 
 ```bash
 cd frontend
@@ -45,7 +28,9 @@ npm run dev
 
 Then open http://127.0.0.1:5173.
 
-The GitHub page shows the `sherynakuipers` account by default. Set the `GITHUB_USERNAME` environment variable to load another profile.
+## Publishing
+
+Every push to `main` is checked, built and published by the workflow in `.github/workflows/deploy.yml`.
 
 ## Editing the content
 
@@ -53,7 +38,7 @@ All text lives in JSON files in `frontend/src/content`, so no code changes are n
 
 | File | Content |
 |---|---|
-| `site.json` | Name, job title and social links |
+| `site.json` | Name, job title and social links. The GitHub page loads the account in `githubUrl` |
 | `pages.json` | Navigation links |
 | `home.json` | Homepage |
 | `about.json` | Introduction on the About page |
