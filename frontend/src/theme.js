@@ -11,6 +11,11 @@ const garden = {
   cream: '#faf9f4',
 }
 
+const focusRing = {
+  outline: `3px solid ${garden.cream}`,
+  boxShadow: `0 0 0 6px ${garden.ink}`,
+}
+
 export const theme = createTheme({
   cssVariables: { colorSchemeSelector: 'data' },
   colorSchemes: {
@@ -59,6 +64,12 @@ export const theme = createTheme({
     button: { textTransform: 'none', fontWeight: 700, fontSize: '1rem' },
   },
   components: {
+    MuiCssBaseline: {
+      styleOverrides: { ':focus-visible': focusRing },
+    },
+    MuiButtonBase: {
+      styleOverrides: { root: { '&&.Mui-focusVisible': focusRing } },
+    },
     MuiButton: {
       defaultProps: { disableElevation: true },
       styleOverrides: { root: { borderRadius: 999, padding: '10px 24px' } },

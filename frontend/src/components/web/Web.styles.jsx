@@ -41,10 +41,6 @@ export const Node = styled(motion.button)(({ theme }) => ({
   cursor: 'pointer',
   transition: 'background-color 200ms, color 200ms, scale 200ms',
   '&:hover': { scale: '1.08' },
-  '&:focus-visible': {
-    outline: `3px solid ${theme.vars.palette.primary.main}`,
-    outlineOffset: 3,
-  },
   '&[data-discovered="true"]': {
     color: theme.vars.palette.garden.ink,
     backgroundColor: theme.vars.palette.garden.leaf,

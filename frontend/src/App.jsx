@@ -3,24 +3,22 @@ import { ThemeProvider } from '@mui/material/styles'
 import { MotionConfig } from 'motion/react'
 import { createBrowserRouter, RouterProvider } from 'react-router'
 import Layout from './components/Layout'
-import About from './pages/About'
-import Contact from './pages/Contact'
-import GitHub from './pages/GitHub'
 import Home from './pages/Home'
-import NotFound from './pages/NotFound'
-import Resume from './pages/Resume'
 import { theme } from './theme'
+
+const lazyPage = (load) => async () => ({ Component: (await load()).default })
 
 const router = createBrowserRouter([
   {
     Component: Layout,
+    HydrateFallback: () => null,
     children: [
       { path: '/', Component: Home },
-      { path: '/about', Component: About },
-      { path: '/resume', Component: Resume },
-      { path: '/github', Component: GitHub },
-      { path: '/contact', Component: Contact },
-      { path: '*', Component: NotFound },
+      { path: '/about', lazy: lazyPage(() => import('./pages/About')) },
+      { path: '/resume', lazy: lazyPage(() => import('./pages/Resume')) },
+      { path: '/github', lazy: lazyPage(() => import('./pages/GitHub')) },
+      { path: '/contact', lazy: lazyPage(() => import('./pages/Contact')) },
+      { path: '*', lazy: lazyPage(() => import('./pages/NotFound')) },
     ],
   },
 ])
