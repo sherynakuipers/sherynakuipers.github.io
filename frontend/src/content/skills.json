@@ -1,0 +1,27 @@
+{
+  "title": "Skills garden",
+  "groups": [
+    {
+      "title": "Development",
+      "skills": [
+        "Full-stack development",
+        "RESTful APIs",
+        "UI/UX",
+        "CI/CD"
+      ]
+    },
+    {
+      "title": "Working together",
+      "skills": [
+        "Agile / Scrum",
+        "Cross-functional collaboration & communication",
+        "Analytical & problem-solving skills",
+        "Planning & organisation"
+      ]
+    },
+    {
+      "title": "Languages",
+      "skills": ["Dutch (fluent)", "English (fluent)"]
+    }
+  ]
+}
