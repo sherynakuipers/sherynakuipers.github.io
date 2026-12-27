@@ -8,7 +8,6 @@ My personal website, where I introduce myself as a software engineer. The theme 
 - **About**: who I am, with an interactive web of facts about me
 - **Resume**: work, education, associations, certificates and a skills garden
 - **GitHub**: my profile and latest projects, loaded live from GitHub
-- **Contact**: a form for small software projects (coming soon)
 
 The site has a light and a dark mode, works on phones and respects the reduced motion setting.
 
@@ -46,7 +45,7 @@ All text lives in JSON files in `frontend/src/content`, so no code changes are n
 | `resume.json` | Work, education, associations and certificates |
 | `skills.json` | Skills garden |
 | `github.json` | Text on the GitHub page |
-| `contact.json` | Contact page and form fields |
+| `contact.json` | Contact page, which is not on the site yet |
 | `notFound.json` | 404 page |
 
 Colours and fonts are in `frontend/src/theme.js`.
