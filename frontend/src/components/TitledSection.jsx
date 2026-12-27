@@ -20,7 +20,7 @@ const Title = styled(Typography)(({ theme }) => ({
   [theme.breakpoints.down('md')]: { position: 'static' },
 }))
 
-export default function ResumeSection({ title, children }) {
+export default function TitledSection({ title, children }) {
   return (
     <Root>
       <Title variant="h2">{title}</Title>

@@ -1,7 +1,7 @@
 import CssBaseline from '@mui/material/CssBaseline'
 import { ThemeProvider } from '@mui/material/styles'
 import { MotionConfig } from 'motion/react'
-import { createBrowserRouter, RouterProvider } from 'react-router'
+import { createBrowserRouter, Navigate, RouterProvider } from 'react-router'
 import Layout from './components/Layout'
 import Home from './pages/Home'
 import { theme } from './theme'
@@ -14,7 +14,9 @@ const router = createBrowserRouter([
     HydrateFallback: () => null,
     children: [
       { path: '/', Component: Home },
-      { path: '/about', lazy: lazyPage(() => import('./pages/About')) },
+      { path: '/about', element: <Navigate to="/professional" replace /> },
+      { path: '/professional', lazy: lazyPage(() => import('./pages/Professional')) },
+      { path: '/personal', lazy: lazyPage(() => import('./pages/Personal')) },
       { path: '/resume', lazy: lazyPage(() => import('./pages/Resume')) },
       { path: '/github', lazy: lazyPage(() => import('./pages/GitHub')) },
       { path: '*', lazy: lazyPage(() => import('./pages/NotFound')) },

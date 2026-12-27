@@ -1,6 +1,6 @@
 import useMediaQuery from '@mui/material/useMediaQuery'
 import { useState } from 'react'
-import about from '../../content/about.json'
+import personal from '../../content/personal.json'
 import thoughts from '../../content/web.json'
 import { useDriftingNodes } from '../../hooks/useDriftingNodes'
 import NetworkLink from '../NetworkLink'
@@ -12,7 +12,7 @@ import WebNode from './WebNode'
 const ring = createRing(thoughts.length)
 const columns = createColumns(thoughts.length)
 const links = createLinks(thoughts.length)
-const intro = { label: about.web.title, text: about.web.hint }
+const intro = { label: personal.web.title, text: personal.web.hint }
 
 export default function Web() {
   const isPhone = useMediaQuery((theme) => theme.breakpoints.down('sm'))
@@ -60,9 +60,9 @@ export default function Web() {
         title={current.label}
         text={current.text}
         progress={
-          isComplete ? about.web.complete : `${discovered.length} / ${thoughts.length}`
+          isComplete ? personal.web.complete : `${discovered.length} / ${thoughts.length}`
         }
-        action={about.web.next}
+        action={personal.web.next}
         onNext={selectRandom}
       />
     </Root>

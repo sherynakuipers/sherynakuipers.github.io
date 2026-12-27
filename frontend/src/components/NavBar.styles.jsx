@@ -35,11 +35,12 @@ export const Logo = styled('img')({
 
 export const Links = styled('nav')({ display: 'flex' })
 
-export const PageLink = styled(NavLink)(({ theme }) => ({
+const navItem = ({ theme }) => ({
   position: 'relative',
   padding: theme.spacing(1, 2),
   borderRadius: 999,
   color: theme.vars.palette.text.primary,
+  fontSize: '1rem',
   textDecoration: 'none',
   transition: 'color 200ms',
   '&:hover': { color: theme.vars.palette.primary.main },
@@ -48,7 +49,18 @@ export const PageLink = styled(NavLink)(({ theme }) => ({
     padding: theme.spacing(1),
     fontSize: '0.875rem',
   },
-}))
+})
+
+export const PageLink = styled(NavLink)(navItem)
+
+export const MenuButton = styled('button')(navItem, {
+  display: 'flex',
+  alignItems: 'center',
+  border: 0,
+  backgroundColor: 'transparent',
+  fontFamily: 'inherit',
+  cursor: 'pointer',
+})
 
 export const ActivePill = styled(motion.span)(({ theme }) => ({
   position: 'absolute',

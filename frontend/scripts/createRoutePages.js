@@ -2,6 +2,10 @@
 import { copyFileSync, readFileSync } from 'node:fs'
 
 const pages = JSON.parse(readFileSync('src/content/pages.json', 'utf8'))
-const routes = [...pages.map(({ path }) => path), '/404']
+const routes = pages
+  .flatMap((page) => [page, ...(page.children ?? [])])
+  .map(({ path }) => path)
 
-routes.forEach((route) => copyFileSync('dist/index.html', `dist${route}.html`))
+for (const route of [...routes, '/404']) {
+  copyFileSync('dist/index.html', `dist${route}.html`)
+}

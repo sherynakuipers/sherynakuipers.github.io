@@ -5,7 +5,7 @@ My personal website, where I introduce myself as a software engineer. The theme 
 ## Pages
 
 - **Home**: an introduction with short summaries of the other pages
-- **About**: who I am, with an interactive web of facts about me
+- **About**: my professional life and ambitions and my personal life with an interactive web of facts
 - **Resume**: work, education, associations, certificates and a skills garden
 - **GitHub**: my profile and latest projects, loaded live from GitHub
 
@@ -40,7 +40,8 @@ All text lives in JSON files in `frontend/src/content`, so no code changes are n
 | `site.json` | Name, job title and social links. The GitHub page loads the account in `githubUrl` |
 | `pages.json` | Navigation links |
 | `home.json` | Homepage |
-| `about.json` | Introduction on the About page |
+| `professional.json` | Professional life page |
+| `personal.json` | Personal life page |
 | `web.json` | Facts in the interactive web |
 | `resume.json` | Work, education, associations and certificates |
 | `skills.json` | Skills garden |

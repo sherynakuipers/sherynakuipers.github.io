@@ -1,7 +1,17 @@
 [
   {
     "path": "/about",
-    "label": "About"
+    "label": "About",
+    "children": [
+      {
+        "path": "/professional",
+        "label": "Professional life"
+      },
+      {
+        "path": "/personal",
+        "label": "Personal life"
+      }
+    ]
   },
   {
     "path": "/resume",

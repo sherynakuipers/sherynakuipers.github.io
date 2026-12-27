@@ -14,7 +14,7 @@ export default function Home() {
       <Garden />
       <Story>
         <Hero />
-        <Chapter to="/about" {...home.about} />
+        <Chapter to="/personal" {...home.about} />
         <Chapter to="/resume" {...home.resume}>
           <RoleList roles={resume.work.slice(0, 3)} />
         </Chapter>

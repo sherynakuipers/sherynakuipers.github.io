@@ -17,7 +17,7 @@ export default function Hero() {
             <strong>{site.title}.</strong> {home.tagline}
           </Tagline>
           <Actions>
-            <ArrowLink to="/about">About me</ArrowLink>
+            <ArrowLink to="/professional">About me</ArrowLink>
             <OutlinedArrowLink to="/resume">Resume</OutlinedArrowLink>
           </Actions>
         </Reveal>
