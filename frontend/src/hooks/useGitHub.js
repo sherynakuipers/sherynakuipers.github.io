@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { getProfile } from '../services/github'
 
 export function useGitHub() {
   const [profile, setProfile] = useState(null)
@@ -9,9 +10,7 @@ export function useGitHub() {
 
     const loadProfile = async () => {
       try {
-        const response = await fetch('/api/github', { signal: controller.signal })
-        if (!response.ok) throw new Error(response.statusText)
-        setProfile(await response.json())
+        setProfile(await getProfile(controller.signal))
       } catch {
         if (!controller.signal.aborted) setHasError(true)
       }
