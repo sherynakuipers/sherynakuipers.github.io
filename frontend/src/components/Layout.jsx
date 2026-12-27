@@ -18,6 +18,9 @@ const fadeIn = {
   transition: { duration: 0.3 },
 }
 
+// Every full page load has the key 'default', so those are stored per page.
+const getScrollKey = ({ key, pathname }) => (key === 'default' ? pathname : key)
+
 export default function Layout() {
   const { pathname } = useLocation()
 
@@ -28,7 +31,7 @@ export default function Layout() {
         <Outlet />
       </Main>
       <Footer />
-      <ScrollRestoration />
+      <ScrollRestoration getKey={getScrollKey} />
     </Root>
   )
 }
