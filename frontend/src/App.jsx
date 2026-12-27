@@ -17,6 +17,7 @@ const router = createBrowserRouter([
       { path: '/about', element: <Navigate to="/professional" replace /> },
       { path: '/professional', lazy: lazyPage(() => import('./pages/Professional')) },
       { path: '/personal', lazy: lazyPage(() => import('./pages/Personal')) },
+      { path: '/facts', lazy: lazyPage(() => import('./pages/Facts')) },
       { path: '/resume', lazy: lazyPage(() => import('./pages/Resume')) },
       { path: '/github', lazy: lazyPage(() => import('./pages/GitHub')) },
       { path: '*', lazy: lazyPage(() => import('./pages/NotFound')) },

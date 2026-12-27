@@ -5,7 +5,8 @@ My personal website, where I introduce myself as a software engineer. The theme 
 ## Pages
 
 - **Home**: an introduction with short summaries of the other pages
-- **About**: my professional life and ambitions and my personal life with an interactive web of facts
+- **About**: my professional life and ambitions, and my personal life as a small game where you explore a terrarium as a gecko
+- **Facts**: the same personal facts in an interactive web, for visitors who want to skip the game
 - **Resume**: work, education, associations, certificates and a skills garden
 - **GitHub**: my profile and latest projects, loaded live from GitHub
 
@@ -41,8 +42,9 @@ All text lives in JSON files in `frontend/src/content`, so no code changes are n
 | `pages.json` | Navigation links |
 | `home.json` | Homepage |
 | `professional.json` | Professional life page |
-| `personal.json` | Personal life page |
-| `web.json` | Facts in the interactive web |
+| `personal.json` | Personal life and facts pages |
+| `web.json` | Facts in the interactive web and the terrarium |
+| `terrarium.json` | Text in the terrarium and where the objects are hidden |
 | `resume.json` | Work, education, associations and certificates |
 | `skills.json` | Skills garden |
 | `github.json` | Text on the GitHub page |

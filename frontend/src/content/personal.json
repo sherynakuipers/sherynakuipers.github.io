@@ -1,5 +1,10 @@
 {
   "title": "Personal life",
+  "factsLink": "Just show me the facts",
+  "facts": {
+    "title": "Just the facts",
+    "back": "Back to the terrarium"
+  },
   "web": {
     "title": "Sheryna's web",
     "hint": "Every node is a little piece of me. Pick one to start exploring.",

@@ -2,7 +2,8 @@ const CENTER = { x: 50, y: 50 }
 
 const placeInRing = (index, count) => {
   const angle = (index / count) * 2 * Math.PI - Math.PI / 2
-  const reach = index % 2 ? 0.68 : 1
+  const canAlternate = count % 2 === 0
+  const reach = canAlternate && index % 2 ? 0.68 : 1
   return {
     x: 50 + 40 * reach * Math.cos(angle),
     y: 50 + 44 * reach * Math.sin(angle),

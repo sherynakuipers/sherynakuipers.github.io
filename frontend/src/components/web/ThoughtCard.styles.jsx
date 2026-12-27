@@ -1,7 +1,5 @@
-import Button from '@mui/material/Button'
 import { styled } from '@mui/material/styles'
 import Typography from '@mui/material/Typography'
-import { motion } from 'motion/react'
 
 export const Card = styled('div')(({ theme }) => ({
   display: 'flex',
@@ -24,7 +22,7 @@ export const Card = styled('div')(({ theme }) => ({
   },
 }))
 
-export const Message = styled(motion.div)({ flex: 1 })
+export const Message = styled('div')({ flex: 1 })
 
 export const Text = styled(Typography)(({ theme }) => ({
   marginTop: theme.spacing(1),
@@ -38,10 +36,4 @@ export const Controls = styled('div')(({ theme }) => ({
   justifyContent: 'space-between',
   gap: theme.spacing(2),
   width: '100%',
-}))
-
-export const NextButton = styled(Button)(({ theme }) => ({
-  flexShrink: 0,
-  color: theme.vars.palette.garden.ink,
-  backgroundColor: theme.vars.palette.garden.pot,
 }))

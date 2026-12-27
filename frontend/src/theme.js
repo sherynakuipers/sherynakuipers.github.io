@@ -11,6 +11,18 @@ const garden = {
   cream: '#faf9f4',
 }
 
+const treasure = {
+  orange: '#d9822b',
+  red: '#c4553b',
+  blue: '#4f8aa8',
+  sky: '#cfe3e6',
+  green: '#5f8f35',
+  yellow: garden.pot,
+  grey: '#a5a69c',
+  cream: garden.cream,
+  ink: garden.ink,
+}
+
 const focusRing = {
   outline: `3px solid ${garden.cream}`,
   boxShadow: `0 0 0 6px ${garden.ink}`,
@@ -26,6 +38,16 @@ export const theme = createTheme({
         text: { primary: '#2b3a1e', secondary: '#50592c' },
         divider: '#d9dbc8',
         garden: { ...garden, olive: '#626c38', shade: '#50592c', web: '#a5a69c' },
+        terrarium: {
+          wall: '#e6ebcf',
+          hill: '#c9d3a0',
+          light: '#f5e6a3',
+          soil: '#8a6f4d',
+          wood: '#6f5638',
+          rock: '#a5a69c',
+          water: '#9cc3bd',
+        },
+        treasure,
       },
     },
     dark: {
@@ -41,6 +63,16 @@ export const theme = createTheme({
           shade: '#323a1b',
           web: '#6f7a5a',
         },
+        terrarium: {
+          wall: '#20281a',
+          hill: '#2f3a21',
+          light: '#4a5535',
+          soil: '#4a3b29',
+          wood: '#5a4630',
+          rock: '#5d6355',
+          water: '#3f5f5c',
+        },
+        treasure,
       },
     },
   },
@@ -65,7 +97,10 @@ export const theme = createTheme({
   },
   components: {
     MuiCssBaseline: {
-      styleOverrides: { ':focus-visible': focusRing },
+      styleOverrides: {
+        html: { scrollPaddingTop: 96 },
+        ':focus-visible': focusRing,
+      },
     },
     MuiButtonBase: {
       styleOverrides: { root: { '&&.Mui-focusVisible': focusRing } },

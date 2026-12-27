@@ -1,0 +1,23 @@
+{
+  "start": {
+    "title": "What's hiding in here?",
+    "text": "Nine little pieces of me are hidden in here. Use the arrow keys or click or tap, to move the gecko.",
+    "play": "Play"
+  },
+  "label": "Terrarium. Move the gecko with the arrow keys.",
+  "hidden": "Hidden object",
+  "help": "Help me find one",
+  "complete": "You found everything!",
+  "restart": "Play again",
+  "treasures": [
+    { "id": "breakfast", "x": 130, "y": 680 },
+    { "id": "basketball", "x": 530, "y": 690 },
+    { "id": "reptiles", "x": 650, "y": 120 },
+    { "id": "frogs", "x": 850, "y": 720 },
+    { "id": "aunt", "x": 1130, "y": 260 },
+    { "id": "snowboard", "x": 1450, "y": 670 },
+    { "id": "green", "x": 1820, "y": 690 },
+    { "id": "avatar", "x": 2078, "y": 700 },
+    { "id": "twirling", "x": 2180, "y": 230 }
+  ]
+}

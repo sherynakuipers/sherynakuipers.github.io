@@ -1,6 +1,9 @@
 import Typography from '@mui/material/Typography'
-import { AnimatePresence } from 'motion/react'
-import { Card, Controls, Message, NextButton, Text } from './ThoughtCard.styles'
+import { AnimatePresence, motion } from 'motion/react'
+import AccentButton from '../AccentButton'
+import { Card, Controls, Message, Text } from './ThoughtCard.styles'
+
+const Fact = motion.div
 
 const swap = {
   initial: { opacity: 0, y: 12 },
@@ -12,15 +15,19 @@ const swap = {
 export default function ThoughtCard({ title, text, progress, action, onNext }) {
   return (
     <Card>
-      <AnimatePresence mode="wait" initial={false}>
-        <Message key={title} aria-live="polite" {...swap}>
-          <Typography variant="h3">{title}</Typography>
-          <Text>{text}</Text>
-        </Message>
-      </AnimatePresence>
+      <Message aria-live="polite">
+        <AnimatePresence mode="wait" initial={false}>
+          <Fact key={title} {...swap}>
+            <Typography variant="h3" component="h2">
+              {title}
+            </Typography>
+            <Text>{text}</Text>
+          </Fact>
+        </AnimatePresence>
+      </Message>
       <Controls>
         <span>{progress}</span>
-        <NextButton onClick={onNext}>{action}</NextButton>
+        <AccentButton onClick={onNext}>{action}</AccentButton>
       </Controls>
     </Card>
   )
