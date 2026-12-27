@@ -23,6 +23,62 @@
       "place": "Breur Groothandel",
       "period": "June 2024 - December 2024",
       "text": "Focused on populating web pages with content and setting up email campaigns."
+    },
+    {
+      "title": "Crewlid",
+      "place": "McDonald's",
+      "period": "March 2022 - June 2024",
+      "text": "Worked across the whole restaurant, from preparing food and drinks to packing orders, serving guests and cleaning."
+    }
+  ],
+  "education": [
+    {
+      "title": "HBO Associate Degree Software Development",
+      "place": "Hogeschool Rotterdam - finished"
+    },
+    {
+      "title": "HBO Bachelor Informatica",
+      "place": "Hogeschool Rotterdam - not finished"
+    },
+    {
+      "title": "HAVO Economie & Maatschappij",
+      "place": "Wolfert Dalton - finished"
+    }
+  ],
+  "associations": [
+    {
+      "title": "Co-Founder",
+      "place": "Study association Women In Tech",
+      "period": "June 2025 - July 2026",
+      "text": "Contributed to the founding and development of Women in Tech, focusing on external communications, building professional relationships and organising workshops and events."
+    },
+    {
+      "title": "Basketball coach",
+      "place": "Basketball club Cady'73",
+      "period": "May 2024 - June 2025",
+      "text": "Coached and supported a girls' basketball team alongside two other coaches, further developing my leadership and communication skills."
+    }
+  ],
+  "certificates": [
+    {
+      "title": "Microsoft 365 Certified: Fundamentals",
+      "place": "Microsoft",
+      "period": "August 2025"
+    },
+    {
+      "title": "Microsoft Certified: Azure Fundamentals",
+      "place": "Microsoft",
+      "period": "August 2025"
+    },
+    {
+      "title": "Responsive Web Design",
+      "place": "FreeCodeCamp",
+      "period": "June 2024"
+    },
+    {
+      "title": "JavaScript Algorithms & Datastructures",
+      "place": "FreeCodeCamp",
+      "period": "June 2023"
     }
   ]
 }
