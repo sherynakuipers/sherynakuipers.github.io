@@ -1,12 +1,7 @@
-import {
-  useAnimationFrame,
-  useInView,
-  useMotionValue,
-  useReducedMotion,
-  useTransform,
-} from 'motion/react'
-import { useEffect, useRef } from 'react'
-import { Dot, Line, Svg } from './Network.styles'
+import { styled } from '@mui/material/styles'
+import { motion, useTransform } from 'motion/react'
+import { useDriftingNodes } from '../hooks/useDriftingNodes'
+import NetworkLink from './NetworkLink'
 
 const NODE_COUNT = 40
 const MAX_LINK_LENGTH = 19
@@ -26,21 +21,13 @@ const links = nodes.flatMap((node, from) =>
     .filter(({ to, length }) => from < to && length < MAX_LINK_LENGTH),
 )
 
-function moveNode(node, index, time, pointer) {
-  const pull = 0.3 * Math.exp(-((distance(node, pointer) / 22) ** 2))
-  return {
-    x: node.x + Math.sin(time / 1800 + index) + (pointer.x - node.x) * pull,
-    y: node.y + Math.cos(time / 2200 + index * 2) + (pointer.y - node.y) * pull,
-  }
-}
+const Svg = styled('svg')({ width: '100%', overflow: 'visible' })
 
-function NetworkLink({ positions, from, to }) {
-  const x1 = useTransform(positions, (all) => all[from].x)
-  const y1 = useTransform(positions, (all) => all[from].y)
-  const x2 = useTransform(positions, (all) => all[to].x)
-  const y2 = useTransform(positions, (all) => all[to].y)
-  return <Line x1={x1} y1={y1} x2={x2} y2={y2} />
-}
+const Dot = styled(motion.circle)(({ theme }) => ({
+  r: 0.8,
+  fill: theme.vars.palette.garden.web,
+  '&:nth-of-type(3n + 1)': { r: 1.2 },
+}))
 
 function NetworkNode({ positions, index }) {
   const cx = useTransform(positions, (all) => all[index].x)
@@ -49,35 +36,7 @@ function NetworkNode({ positions, index }) {
 }
 
 export default function Network(props) {
-  const ref = useRef(null)
-  const target = useRef({ x: -100, y: -100 })
-  const pointer = useRef({ x: -100, y: -100 })
-  const positions = useMotionValue(nodes)
-  const inView = useInView(ref)
-  const reducedMotion = useReducedMotion()
-
-  useEffect(() => {
-    const trackPointer = ({ clientX, clientY }) => {
-      const box = ref.current.getBoundingClientRect()
-      target.current = {
-        x: ((clientX - box.left) / box.width) * 100,
-        y: ((clientY - box.top) / box.height) * 100,
-      }
-    }
-    window.addEventListener('pointermove', trackPointer)
-    return () => window.removeEventListener('pointermove', trackPointer)
-  }, [])
-
-  useAnimationFrame((time) => {
-    if (!inView || reducedMotion) return
-    pointer.current = {
-      x: pointer.current.x + (target.current.x - pointer.current.x) * 0.08,
-      y: pointer.current.y + (target.current.y - pointer.current.y) * 0.08,
-    }
-    positions.set(
-      nodes.map((node, index) => moveNode(node, index, time, pointer.current)),
-    )
-  })
+  const { ref, positions } = useDriftingNodes(nodes)
 
   return (
     <Svg ref={ref} viewBox="0 0 100 100" aria-hidden="true" {...props}>
