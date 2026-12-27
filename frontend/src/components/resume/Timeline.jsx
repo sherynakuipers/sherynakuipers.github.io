@@ -20,7 +20,7 @@ function TimelineItem({ title, place, period, text }) {
         <path d={LEAF_PATH} transform="translate(0 36) rotate(-35)" />
       </Leaf>
       <Reveal>
-        <MutedText>{period}</MutedText>
+        {period && <MutedText>{period}</MutedText>}
         <Typography variant="h3">{title}</Typography>
         <Place>{place}</Place>
         {text && <Text>{text}</Text>}
