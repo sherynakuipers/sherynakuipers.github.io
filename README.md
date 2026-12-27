@@ -52,3 +52,7 @@ All text lives in JSON files in `frontend/src/content`, so no code changes are n
 | `notFound.json` | 404 page |
 
 Colours and fonts are in `frontend/src/theme.js`.
+
+## Later
+
+- Improve the readability of the codebase
